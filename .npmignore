@@ -1,0 +1,42 @@
+# Исходный код
+src/
+tests/
+
+# Конфигурационные файлы разработки
+tsconfig.json
+tsconfig.vitest.json
+vitest.config.ts
+
+# Примеры (не нужны в npm пакете)
+examples/
+
+# Файлы разработки
+.gitignore
+.npmignore
+.github/
+
+# Временные файлы
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+logs/
+*.log
+
+# Переменные окружения
+.env*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
